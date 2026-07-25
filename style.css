@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Prompt:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-dark: #0A1918;
+    --text-main: #0E2430;
+    --text-muted: #4A5568;
+    --accent-gold: #B8860B;
+    --gold-bright: #D4AF37;
+    --bg-cream: #FAF8F5;
+    --card-bg: #FFFFFF;
+    --line-gold: rgba(184, 134, 11, 0.25);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Prompt', sans-serif;
+    background-color: var(--bg-cream);
+    color: var(--text-main);
+    line-height: 1.8;
+}
+
+h1, h2, h3, h4, .brand {
+    font-family: 'Cormorant Garamond', 'Prompt', serif;
+    color: var(--primary-dark);
+}
+
+/* Header & Nav */
+.site-header {
+    position: sticky; top: 0; z-index: 1000;
+    background: rgba(10, 25, 24, 0.95); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line-gold); padding: 16px 0;
+}
+.site-header .bar {
+    max-width: 1280px; margin: 0 auto; padding: 0 32px;
+    display: flex; justify-content: space-between; align-items: center;
+}
+.brand {
+    font-size: 1.6rem; font-weight: 700; color: var(--gold-bright);
+    text-decoration: none; letter-spacing: 3px; display: flex; align-items: center; gap: 10px;
+}
+.brand .dot { width: 8px; height: 8px; background-color: var(--gold-bright); border-radius: 50%; }
+.nav-links { display: flex; gap: 24px; }
+.nav-links a {
+    color: rgba(255, 255, 255, 0.9); text-decoration: none; font-size: 0.9rem;
+    letter-spacing: 1px; transition: all 0.3s;
+}
+.nav-links a:hover, .nav-links a.active {
+    color: var(--gold-bright); border-bottom: 2px solid var(--gold-bright); padding-bottom: 4px;
+}
+
+/* Section Header Fix (คมชัด 100%) */
+.page-header {
+    text-align: center; padding: 50px 20px 30px;
+    background: linear-gradient(180deg, rgba(184, 134, 11, 0.05) 0%, rgba(250, 248, 245, 0) 100%);
+    border-bottom: 1px solid rgba(184, 134, 11, 0.12);
+}
+.page-subtitle {
+    color: var(--accent-gold) !important; font-size: 0.95rem; font-weight: 600;
+    letter-spacing: 3px; text-transform: uppercase; display: block; margin-bottom: 8px;
+}
+.page-title {
+    font-size: 3rem; font-weight: 700; color: var(--primary-dark) !important; margin-bottom: 10px;
+}
+.page-desc { color: var(--text-muted) !important; font-size: 0.95rem; max-width: 600px; margin: 0 auto; }
+
+.wrap { max-width: 1280px; margin: 0 auto; padding: 40px 24px 80px; }
+
+/* Buttons */
+.btn-gold {
+    background: linear-gradient(135deg, #D4AF37 0%, #AA7C11 100%);
+    color: #000; font-weight: 600; padding: 10px 22px; font-size: 0.85rem;
+    text-decoration: none; border-radius: 2px; text-transform: uppercase; display: inline-block;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8"><title>โปรโมชั่น - Grand Horizon</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .promo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 30px; }
+        .promo-card {
+            background: #FFF; border-radius: 8px; overflow: hidden;
+            border: 1px solid rgba(184, 134, 11, 0.25); box-shadow: 0 10px 25px rgba(0,0,0,0.08); padding: 24px;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="bar">
+            <a href="index.html" class="brand"><span class="dot"></span>GRAND HORIZON</a>
+            <nav class="nav-links">
+                <a href="index.html">หน้าแรก</a>
+                <a href="rooms.html">ห้องพัก</a>
+                <a href="gallery.html">แกลเลอรี</a>
+                <a href="promotions.html" class="active">โปรโมชั่น</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <span class="page-subtitle">Exclusive Offers</span>
+        <h1 class="page-title">โปรโมชั่นและข้อเสนอพิเศษ</h1>
+        <p class="page-desc">รับสิทธิประโยชน์สูงสุดเมื่อสำรองห้องพักโดยตรงกับ Grand Horizon Resort</p>
+    </section>
+
+    <main class="wrap">
+        <div class="promo-grid">
+            <div class="promo-card">
+                <span class="page-subtitle">ส่วนลด 30%</span>
+                <h3 style="margin-bottom:10px;">Early Bird Getaway</h3>
+                <p style="color:var(--text-muted); margin-bottom:20px;">จองห้องพักล่วงหน้า 30 วัน รับส่วนลดทันที 30% พร้อมอาหารเช้าฟรี</p>
+                <a href="#" class="btn-gold">รับสิทธิ์จอง</a>
+            </div>
+            <div class="promo-card">
+                <span class="page-subtitle">แพ็กเกจพิเศษ</span>
+                <h3 style="margin-bottom:10px;">Honeymoon Escape</h3>
+                <p style="color:var(--text-muted); margin-bottom:20px;">สวีต 3 วัน 2 คืน ในพูลวิลล่า ฟรีสปาคู่รักและดินเนอร์ใต้แสงเทียน</p>
+                <a href="#" class="btn-gold">รับสิทธิ์จอง</a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

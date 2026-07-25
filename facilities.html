@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สิ่งอำนวยความสะดวก - Grand Horizon Resort</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .facility-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            background: #FFF;
+            padding: 40px;
+            border-radius: 8px;
+            border: 1px solid rgba(184, 134, 11, 0.25);
+            margin-bottom: 40px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+        @media (max-width: 768px) {
+            .facility-section { grid-template-columns: 1fr; }
+        }
+        .facility-img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+        .tag-badge {
+            background: rgba(184, 134, 11, 0.1);
+            color: var(--accent-gold);
+            padding: 4px 12px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="bar">
+            <a href="index.html" class="brand"><span class="dot"></span>GRAND HORIZON</a>
+            <nav class="nav-links">
+                <a href="index.html">หน้าแรก</a>
+                <a href="rooms.html">ห้องพัก</a>
+                <a href="facilities.html" class="active">สิ่งอำนวยความสะดวก</a>
+                <a href="gallery.html">แกลเลอรี</a>
+                <a href="promotions.html">โปรโมชั่น</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <span class="page-subtitle">Facilities & Services</span>
+        <h1 class="page-title">สิ่งอำนวยความสะดวกและบริการระดับพรีเมียม</h1>
+        <p class="page-desc">ยกระดับช่วงเวลาแห่งการพักผ่อนด้วยบริการสปา ร้านอาหารระดับมิชลิน และกิจกรรมสุดพิเศษ</p>
+    </section>
+
+    <main class="wrap">
+
+        <!-- Dining Section -->
+        <div class="facility-section" id="dining">
+            <div>
+                <span class="tag-badge"><i class="fa-solid fa-utensils"></i> Fine Dining & Seafood</span>
+                <h2 style="font-size: 2.2rem; margin-bottom: 15px;">Michelin Dining Experience</h2>
+                <p style="color: var(--text-muted); margin-bottom: 20px;">
+                    สัมผัสรสชาติอันพิถีพิถันจากวัตถุดิบซีฟู้ดสดใหม่ส่งตรงจากทะเล รังสรรค์เมนูโดยเชฟระดับมิชลินสตาร์ บรรยากาศโรแมนติกพร้อมวิวพระอาทิตย์ตกริมชายหาด
+                </p>
+                <a href="index.html" class="btn-gold">จองโต๊ะอาหาร</a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Michelin Dining" class="facility-img">
+        </div>
+
+        <!-- Spa Section -->
+        <div class="facility-section" id="spa">
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80" alt="Horizon Serenity Spa" class="facility-img">
+            <div>
+                <span class="tag-badge"><i class="fa-solid fa-spa"></i> Wellness & Spa Therapy</span>
+                <h2 style="font-size: 2.2rem; margin-bottom: 15px;">Horizon Serenity Spa</h2>
+                <p style="color: var(--text-muted); margin-bottom: 20px;">
+                    ปลดปล่อยความเมื่อยล้าและฟื้นฟูสมดุลของร่างกาย ด้วยทรีตเมนต์สปานวดสมุนไพรสด น้ำมันหอมระเหยสกัดธรรมชาติ และคอร์สอโรมาเธอราพีสูตรเฉพาะ
+                </p>
+                <a href="index.html" class="btn-gold">จองคอร์สสปา</a>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>

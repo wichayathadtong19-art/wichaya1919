@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ชำระเงิน - Grand Horizon Resort</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="bar">
+            <a href="index.html" class="brand"><span class="dot"></span>GRAND HORIZON</a>
+            <nav class="nav-links">
+                <a href="index.html" class="">หน้าแรก</a>
+                <a href="rooms.html" class="active">ห้องพัก</a>
+                <a href="facilities.html" class="">สิ่งอำนวยความสะดวก</a>
+                <a href="gallery.html" class="">แกลเลอรี</a>
+                <a href="offers.html" class="">โปรโมชั่น</a>
+                <a href="about.html" class="">เกี่ยวกับเรา</a>
+                <a href="contact.html" class="">ติดต่อเรา</a>
+                <a href="admin.html" class="btn-admin" style="margin-top:6px;">ระบบหลังบ้าน</a>
+            </nav>
+            <div style="display:flex;align-items:center;gap:12px;">
+                <a href="admin.html" class="btn-admin" id="desktopAdminBtn">ระบบหลังบ้าน</a>
+                <button class="nav-toggle" aria-label="เปิดเมนู"></button>
+            </div>
+        </div>
+    </header>
+    <style>@media (max-width:900px){#desktopAdminBtn{display:none;}}</style>
+    <section class="wrap-narrow" style="padding:56px 24px;">
+        <div class="stepper"><div class="step done"><span class="num">✓</span><span>ข้อมูลผู้เข้าพัก</span></div><span class="bar"></span><div class="step current"><span class="num">2</span><span>ชำระเงิน</span></div><span class="bar"></span><div class="step "><span class="num">3</span><span>เสร็จสิ้น</span></div></div>
+        <h1 style="font-size:1.9rem;margin-top:18px;">ชำระเงินอย่างปลอดภัย</h1>
+        <div class="card card-pad" style="margin-top:28px;text-align:center;">
+            <div style="width:56px;height:56px;border-radius:50%;background:rgba(27,110,106,0.1);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;">
+                <span style="color:var(--teal);font-size:1.5rem;">🔒</span>
+            </div>
+            <p style="color:var(--driftwood);font-size:0.9rem;">ยอดชำระสุทธิ</p>
+            <p class="mono" style="font-size:2.1rem;color:var(--coral);margin-top:6px;">฿2,750</p>
+
+            <div class="chip-row" style="justify-content:center;margin-top:18px;">
+                <span class="chip active">บัตรเครดิต</span>
+                <span class="chip">พร้อมเพย์</span>
+                <span class="chip">โอนผ่านธนาคาร</span>
+            </div>
+
+            <form action="confirmation.html" method="get" style="text-align:left;margin-top:24px;display:flex;flex-direction:column;gap:16px;">
+                <div>
+                    <label class="field-label">ชื่อบนบัตร</label>
+                    <input type="text" placeholder="SOMCHAI JAIDEE" required>
+                </div>
+                <div>
+                    <label class="field-label">หมายเลขบัตร</label>
+                    <input type="text" placeholder="0000 0000 0000 0000" required>
+                </div>
+                <div style="display:flex;gap:14px;">
+                    <div style="flex:1;">
+                        <label class="field-label">วันหมดอายุ</label>
+                        <input type="text" placeholder="MM/YY" required>
+                    </div>
+                    <div style="flex:1;">
+                        <label class="field-label">CVV</label>
+                        <input type="password" placeholder="•••" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" style="margin-top:10px;">ยืนยันการชำระเงิน</button>
+                <p style="font-size:0.75rem;color:var(--driftwood);text-align:center;margin-top:4px;">🔒 ข้อมูลบัตรของคุณถูกเข้ารหัสอย่างปลอดภัย</p>
+            </form>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="wrap">
+            <div>
+                <a href="index.html" class="brand"><span class="dot"></span>GRAND HORIZON</a>
+                <p style="max-width:280px;margin-top:14px;font-size:0.88rem;line-height:1.6;">รีสอร์ทริมหาดที่ตั้งอยู่บนทำเลที่ดีที่สุดของพัทยา มอบวันพักผ่อนที่จำง่าย ลืมยาก</p>
+                <div style="display:flex;gap:12px;margin-top:18px;">
+                    <a href="#" aria-label="Facebook" style="width:34px;height:34px;border-radius:50%;background:rgba(245,239,227,0.08);display:flex;align-items:center;justify-content:center;margin:0;">f</a>
+                    <a href="#" aria-label="Instagram" style="width:34px;height:34px;border-radius:50%;background:rgba(245,239,227,0.08);display:flex;align-items:center;justify-content:center;margin:0;">ig</a>
+                    <a href="#" aria-label="Line" style="width:34px;height:34px;border-radius:50%;background:rgba(245,239,227,0.08);display:flex;align-items:center;justify-content:center;margin:0;">L</a>
+                </div>
+            </div>
+            <div class="cols">
+                <div>
+                    <h4>สำรวจ</h4>
+                    <a href="rooms.html">ห้องพักทั้งหมด</a>
+                    <a href="facilities.html">สิ่งอำนวยความสะดวก</a>
+                    <a href="gallery.html">แกลเลอรี</a>
+                    <a href="offers.html">โปรโมชั่น</a>
+                </div>
+                <div>
+                    <h4>ช่วยเหลือ</h4>
+                    <a href="faq.html">คำถามที่พบบ่อย</a>
+                    <a href="reviews.html">รีวิวจากผู้เข้าพัก</a>
+                    <a href="contact.html">ติดต่อเรา</a>
+                    <a href="admin.html">ระบบหลังบ้าน</a>
+                </div>
+                <div>
+                    <h4>บริษัท</h4>
+                    <a href="about.html">เกี่ยวกับเรา</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">&copy; 2026 Grand Horizon Resort, Pattaya. สงวนลิขสิทธิ์ทุกประการ</div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

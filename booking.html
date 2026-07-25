@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>จองห้องพัก - Grand Horizon Resort Pattaya</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .booking-container {
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 32px;
+            margin-top: 32px;
+        }
+        @media (max-width: 992px) {
+            .booking-container { grid-template-columns: 1fr; }
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--ink, #0E2430);
+        }
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--line, #DDD);
+            border-radius: 8px;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+        .form-control:focus {
+            border-color: var(--teal, #1B6E6A);
+        }
+        .summary-card {
+            position: sticky;
+            top: 100px;
+            background: #fff;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            border: 1px solid var(--line);
+        }
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+            color: var(--driftwood);
+        }
+        .summary-total {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--coral, #E2622F);
+            border-top: 1px solid var(--line);
+            padding-top: 16px;
+            margin-top: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="bar">
+            <a href="index.html" class="brand"><span class="dot"></span>GRAND HORIZON</a>
+            <nav class="nav-links">
+                <a href="index.html">หน้าแรก</a>
+                <a href="rooms.html">ห้องพัก</a>
+                <a href="facilities.html">สิ่งอำนวยความสะดวก</a>
+                <a href="offers.html">โปรโมชั่น</a>
+                <a href="about.html">เกี่ยวกับเรา</a>
+                <a href="contact.html">ติดต่อเรา</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap" style="padding: 60px 24px;">
+        <h1 style="font-size: 2.2rem; color: var(--ink);">ยืนยันการจองห้องพัก</h1>
+        <p style="color: var(--driftwood);">กรอกข้อมูลเพื่อดำเนินการจองห้องพักและรับสิทธิประโยชน์สูงสุด</p>
+
+        <div class="booking-container">
+            <!-- Form Step -->
+            <div>
+                <form id="bookingForm" class="card card-pad" style="background:#fff; border-radius:16px;">
+                    <h3 style="margin-bottom: 20px; color: var(--ink); border-bottom: 2px solid var(--sand); padding-bottom: 10px;">1. รายละเอียดการเข้าพัก</h3>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                        <div class="form-group">
+                            <label><i class="fa-solid fa-calendar-day"></i> วันเช็คอิน</label>
+                            <input type="date" id="checkIn" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fa-solid fa-calendar-check"></i> วันเช็คเอาท์</label>
+                            <input type="date" id="checkOut" class="form-control" required>
+                        </div>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                        <div class="form-group">
+                            <label><i class="fa-solid fa-bed"></i> เลือกประเภทห้องพัก</label>
+                            <select id="roomType" class="form-control">
+                                <option value="3500">Deluxe Sea View (฿3,500 / คืน)</option>
+                                <option value="5500">Grand Horizon Suite (฿5,500 / คืน)</option>
+                                <option value="9800">Beachfront Pool Villa (฿9,800 / คืน)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fa-solid fa-user-group"></i> จำนวนผู้เข้าพัก</label>
+                            <select id="guests" class="form-control">
+                                <option value="1">1 ท่าน</option>
+                                <option value="2" selected>2 ท่าน</option>
+                                <option value="3">3 ท่าน</option>
+                                <option value="4">4 ท่าน</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <h3 style="margin: 30px 0 20px; color: var(--ink); border-bottom: 2px solid var(--sand); padding-bottom: 10px;">2. บริการเสริมพิเศษ</h3>
+                    
+                    <div class="form-group">
+                        <label><input type="checkbox" id="optBreakfast" value="450" checked> รับบุฟเฟต์อาหารเช้า (+฿450 / ท่าน / วัน)</label>
+                    </div>
+                    <div class="form-group">
+                        <label><input type="checkbox" id="optAirport" value="1200"> บริการรถรับ-ส่งสนามบินสุวรรณภูมิ/อู่ตะเภา (+฿1,200)</label>
+                    </div>
+                    <div class="form-group">
+                        <label><input type="checkbox" id="optSpa" value="1500"> แพ็กเกจนวดสปาอโรมา 60 นาที (+฿1,500)</label>
+                    </div>
+
+                    <h3 style="margin: 30px 0 20px; color: var(--ink); border-bottom: 2px solid var(--sand); padding-bottom: 10px;">3. ข้อมูลผู้ติดต่อ</h3>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                        <div class="form-group">
+                            <label>ชื่อ-นามสกุล</label>
+                            <input type="text" class="form-control" placeholder="สมชาย ใจดี" required>
+                        </div>
+                        <div class="form-group">
+                            <label>เบอร์โทรศัพท์</label>
+                            <input type="tel" class="form-control" placeholder="081-234-5678" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>อีเมล</label>
+                        <input type="email" class="form-control" placeholder="somchai@example.com" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-coral" style="width: 100%; padding: 16px; font-size: 1.1rem; border-radius: 8px; margin-top: 20px;">
+                        <i class="fa-solid fa-lock"></i> ยืนยันและชำระเงิน
+                    </button>
+                </form>
+            </div>
+
+            <!-- Summary Sidebar -->
+            <div>
+                <div class="summary-card">
+                    <h3 style="font-size: 1.3rem; margin-bottom: 20px; color: var(--ink);">สรุปรายละเอียด</h3>
+                    
+                    <div class="summary-row">
+                        <span>จำนวนคืนที่พัก:</span>
+                        <span id="sumNights">1 คืน</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>ราคาห้องพัก:</span>
+                        <span id="sumRoomPrice">฿3,500</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>ค่าบริการเสริม:</span>
+                        <span id="sumExtras">฿900</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>ภาษีและค่าบริการ (10%):</span>
+                        <span id="sumTax">฿440</span>
+                    </div>
+
+                    <div class="summary-total">
+                        <span>ยอดรวมทั้งสิ้น:</span>
+                        <span id="sumTotal">฿4,840</span>
+                    </div>
+
+                    <div style="margin-top: 20px; background: rgba(27,110,106,0.08); padding: 12px; border-radius: 8px; font-size: 0.85rem; color: var(--teal);">
+                        <i class="fa-solid fa-shield-halved"></i> การันตีราคาดีที่สุด และรับประกันข้อมูลปลอดภัย 100%
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Calculation JS Script -->
+    <script>
+        const checkInInput = document.getElementById('checkIn');
+        const checkOutInput = document.getElementById('checkOut');
+        const roomTypeSelect = document.getElementById('roomType');
+        const guestsSelect = document.getElementById('guests');
+        const optBreakfast = document.getElementById('optBreakfast');
+        const optAirport = document.getElementById('optAirport');
+        const optSpa = document.getElementById('optSpa');
+
+        // Set default dates
+        const today = new Date();
+        const tomorrow = new Date(today);
+        tomorrow.setDate(tomorrow.getDate() + 1);
+
+        checkInInput.value = today.toISOString().split('T')[0];
+        checkOutInput.value = tomorrow.toISOString().split('T')[0];
+
+        function calculateTotal() {
+            const start = new Date(checkInInput.value);
+            const end = new Date(checkOutInput.value);
+            
+            let nights = Math.ceil((end - start) / (1000 * 60 * 60 * 24));
+            if (nights <= 0 || isNaN(nights)) nights = 1;
+
+            const roomRate = parseFloat(roomTypeSelect.value);
+            const numGuests = parseInt(guestsSelect.value);
+            
+            let roomTotal = roomRate * nights;
+            let extrasTotal = 0;
+
+            if (optBreakfast.checked) extrasTotal += (parseFloat(optBreakfast.value) * numGuests * nights);
+            if (optAirport.checked) extrasTotal += parseFloat(optAirport.value);
+            if (optSpa.checked) extrasTotal += parseFloat(optSpa.value);
+
+            const subtotal = roomTotal + extrasTotal;
+            const tax = subtotal * 0.10;
+            const grandTotal = subtotal + tax;
+
+            document.getElementById('sumNights').innerText = `${nights} คืน`;
+            document.getElementById('sumRoomPrice').innerText = `฿${roomTotal.toLocaleString()}`;
+            document.getElementById('sumExtras').innerText = `฿${extrasTotal.toLocaleString()}`;
+            document.getElementById('sumTax').innerText = `฿${tax.toLocaleString()}`;
+            document.getElementById('sumTotal').innerText = `฿${grandTotal.toLocaleString()}`;
+        }
+
+        // Attach Event Listeners
+        [checkInInput, checkOutInput, roomTypeSelect, guestsSelect, optBreakfast, optAirport, optSpa].forEach(element => {
+            element.addEventListener('change', calculateTotal);
+        });
+
+        calculateTotal();
+
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('🎉 การจองสำเร็จ! ทางรีสอร์ทได้ส่งใบยืนยันการจองไปยังอีเมลของคุณแล้ว');
+        });
+    </script>
+</body>
+</html>
